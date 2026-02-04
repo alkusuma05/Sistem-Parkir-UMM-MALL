@@ -15,7 +15,7 @@ int main() {
     float biaya[MAX_CABANG][MAX_KENDARAAN];
     float totalPendapatan[MAX_CABANG] = {0};
 
-    // Input nama cabang (sekali saja di awal)
+    // Input nama cabang
     printf("===============================================\n");
     printf("           SISTEM PARKIR UMM MALL\n");
     printf("===============================================\n");
@@ -182,3 +182,4 @@ int main() {
 
     return 0;
 }
+
